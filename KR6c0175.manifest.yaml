@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6c0175/v1
+canonical_location: https://kanripo.org/bkk/KR6c0175/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 般若心經小談
+  identifiers:
+    alt_id:
+    - X26n0556
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X26/X26n0556.xml
+    old_id: X26n0556
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0175_000.yaml, hash: 'sha256:5bdb33f245bd6feefff40b0cbb73300a22490669beea656deac9f29cff59a255'}
+  - {seq: 1, filename: KR6c0175_001.yaml, hash: 'sha256:b319a9cd5ba56a7b5fc790396f836eeae9dcbbeb8ece36de0286c7159c584c8a'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6c0175_001.markers.yaml, hash: 'sha256:84445ef665c72e0473e4cc1355f4f14b86d09016ff79cad0b4f64fc912640eee'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0175_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 1112
+  label: 心經小談
+  type: juan
+  level: 1
+hash: sha256:1a227e5925da05212653257b1758d7dd39b0314f1f83337b9d20d87ffa54a136
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: X
