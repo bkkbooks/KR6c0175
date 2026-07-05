@@ -26,7 +26,6 @@ markers:
   - {type: punctuation, offset: 47, content: ，, id: KR6c0175_X_001-bkkpn7}
   - {type: punctuation, offset: 51, content: 。, id: KR6c0175_X_001-bkkpn8}
   - {type: punctuation, offset: 56, content: ，, id: KR6c0175_X_001-bkkpn9}
-  - {type: substitution, offset: 57, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 62, content: ，, id: KR6c0175_X_001-bkkpn10}
   - {type: line-break, offset: 64, content: '', id: KR6c0175_X_001-0880b09, ed: X, 'n': 0880b09}
   - {type: line-break, offset: 64, content: '', id: KR6c0175_X_001-0943a06, ed: R041, 'n': 0943a06}
@@ -311,7 +310,6 @@ markers:
   - {type: line-break, offset: 1098, content: '', id: KR6c0175_X_001-0944b03, ed: R041, 'n': 0944b03}
   - {type: punctuation, offset: 1104, content: 。, id: KR6c0175_X_001-bkkpn167}
   - {type: punctuation, offset: 1108, content: ，, id: KR6c0175_X_001-bkkpn168}
-  - {type: substitution, offset: 1108, original: 脩, replacement: 修, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0760}}
   - {type: punctuation, offset: 1112, content: 。, id: KR6c0175_X_001-bkkpn169}
   - {type: xml-element, offset: 1112, content: '', id: pX26p0881a1108_end, name: p, role: close, attrs: {'xml:id': pX26p0881a1108, 'cb:place': inline}}
   - {type: line-break, offset: 1112, content: '', id: KR6c0175_X_001-0881a13, ed: X, 'n': 0881a13}
@@ -319,4 +317,4 @@ markers:
   - {type: line-break, offset: 1112, content: '', id: KR6c0175_X_001-0881a14, ed: X, 'n': 0881a14}
   - {type: line-break, offset: 1112, content: '', id: KR6c0175_X_001-0944b05, ed: R041, 'n': 0944b05}
   back: []
-hash: sha256:84445ef665c72e0473e4cc1355f4f14b86d09016ff79cad0b4f64fc912640eee
+hash: sha256:bd394880fc33f71398c3338a5b7fb225d15407661d24defd0d4caaf4b22ca906
